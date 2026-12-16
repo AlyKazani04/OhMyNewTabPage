@@ -8,9 +8,6 @@ node_modules
 temp_output.js
 output.js*
 
-# temp working directory (local notes, scratch files — never commit)
-temp/
-
 # temp release build folder
 release
 
